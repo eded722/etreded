@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "aetherglow",
+  "version": "${version}",
+  "name": "AetherGlow",
+  "description": "Atmospheric Cyberpunk & Neon Client Visuals for Minecraft 1.21.4 (China Hat, Target HUD, Jump Circles, Keystrokes, RGB Watermark).",
+  "authors": [
+    "VibeCoded"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.vibecoded.aetherglow.AetherGlowClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
