@@ -1,3 +1,5 @@
+
+
 name: Build AetherGlow JAR
 
 on:
@@ -17,10 +19,13 @@ jobs:
           distribution: 'temurin'
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
       - name: Build with Gradle
+        working-directory: ./AetherGlow-1.21.4-AutoBuild
         run: gradle build
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
           name: AetherGlow-1.21.4-JAR
-          path: build/libs/*.jar
+          path: AetherGlow-1.21.4-AutoBuild/build/libs/*.jar
